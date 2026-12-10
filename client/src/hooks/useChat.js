@@ -9,7 +9,7 @@ function createId() {
 
 /**
  * Manages conversation history (last 10 messages sent as context),
- * API calls to /api/chat, error states, checkbox updates, and regeneration.
+ * API calls to the Render backend, error states, checkbox updates, and regeneration.
  */
 export function useChat() {
   const [messages, setMessages] = useLocalStorage('sgpb_chat_history', []);
@@ -33,7 +33,7 @@ export function useChat() {
         content: m.content,
       }));
 
-    const res = await fetch('/api/chat', {
+    const res = await fetch('https://chat-bot-f5pz.onrender.com/api/chat', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
