@@ -1,0 +1,4378 @@
+{
+  "pricesAreApproximate": true,
+  "ingredients": [
+    {
+      "name": "Tomatoes",
+      "aliases": [
+        "tomato",
+        "tamatar"
+      ],
+      "category": "Vegetables",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 30,
+      "priceMaxINR": 60,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Keep ripe tomatoes stem-side down; refrigerate once fully ripe.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Tomato Puree"
+      ]
+    },
+    {
+      "name": "Onions",
+      "aliases": [
+        "onion",
+        "pyaz",
+        "red onion"
+      ],
+      "category": "Vegetables",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 30,
+      "priceMaxINR": 55,
+      "shelfLife": "3-4 weeks (cool dark pantry)",
+      "storageTip": "Store in a ventilated mesh bag away from potatoes.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Spring Onions"
+      ]
+    },
+    {
+      "name": "Potatoes",
+      "aliases": [
+        "potato",
+        "aloo"
+      ],
+      "category": "Vegetables",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "2-4 weeks (cool dark pantry)",
+      "storageTip": "Keep in a dark cupboard in a paper bag; never refrigerate raw.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sweet Potato"
+      ]
+    },
+    {
+      "name": "Spinach (Palak)",
+      "aliases": [
+        "spinach",
+        "palak"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 20,
+      "priceMaxINR": 40,
+      "shelfLife": "3-5 days (refrigerated)",
+      "storageTip": "Wrap unwashed leaves in a dry paper towel inside an airtight box.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Fresh Coriander"
+      ]
+    },
+    {
+      "name": "Carrots",
+      "aliases": [
+        "carrot",
+        "gajar"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Store in the crisper drawer with a dry paper towel.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Beetroot"
+      ]
+    },
+    {
+      "name": "Bell Peppers (Capsicum)",
+      "aliases": [
+        "capsicum",
+        "bell pepper",
+        "shimla mirch"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 35,
+      "priceMaxINR": 65,
+      "shelfLife": "7-10 days (refrigerated)",
+      "storageTip": "Keep whole and dry in the vegetable crisper.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Cauliflower (Gobi)",
+      "aliases": [
+        "cauliflower",
+        "gobi"
+      ],
+      "category": "Vegetables",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 35,
+      "priceMaxINR": 65,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Wrap loosely in perforated paper or cloth stem-side up.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Broccoli"
+      ]
+    },
+    {
+      "name": "Broccoli",
+      "aliases": [
+        "broccoli"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 60,
+      "priceMaxINR": 100,
+      "shelfLife": "4-6 days (refrigerated)",
+      "storageTip": "Keep dry in an open bag in the crisper drawer.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Cauliflower (Gobi)"
+      ]
+    },
+    {
+      "name": "Cucumber",
+      "aliases": [
+        "cucumber",
+        "kheera"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 20,
+      "priceMaxINR": 40,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Wrap individually in paper towels in the crisper.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Okra (Bhindi)",
+      "aliases": [
+        "okra",
+        "bhindi",
+        "ladyfinger"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 30,
+      "priceMaxINR": 55,
+      "shelfLife": "3-4 days (refrigerated)",
+      "storageTip": "Keep completely dry in a paper bag; wash right before cooking.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "French Beans"
+      ]
+    },
+    {
+      "name": "Eggplant (Brinjal)",
+      "aliases": [
+        "brinjal",
+        "eggplant",
+        "baingan"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "4-5 days (refrigerated)",
+      "storageTip": "Store unwrapped in the crisper away from apples and bananas.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Green Peas",
+      "aliases": [
+        "peas",
+        "matar"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 40,
+      "priceMaxINR": 80,
+      "shelfLife": "4-5 days (refrigerated) / 6 months (frozen)",
+      "storageTip": "Shell fresh peas and freeze in portions if unused within 3 days.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "French Beans"
+      ]
+    },
+    {
+      "name": "French Beans",
+      "aliases": [
+        "french beans",
+        "green beans"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 35,
+      "priceMaxINR": 60,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Store unwashed in a breathable bag with a paper towel.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Green Peas"
+      ]
+    },
+    {
+      "name": "Cabbage",
+      "aliases": [
+        "cabbage",
+        "patta gobi"
+      ],
+      "category": "Vegetables",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 25,
+      "priceMaxINR": 50,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Keep whole head tightly wrapped in the fridge crisper.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Garlic",
+      "aliases": [
+        "garlic",
+        "lahsun"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 45,
+      "priceMaxINR": 85,
+      "shelfLife": "1-2 months (cool dry pantry)",
+      "storageTip": "Store whole bulbs in an open bowl at room temperature.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Ginger",
+      "aliases": [
+        "ginger",
+        "adrak"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 35,
+      "priceMaxINR": 65,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Wrap unpeeled ginger in a dry paper towel inside the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Fresh Coriander",
+      "aliases": [
+        "coriander",
+        "cilantro",
+        "dhania"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 15,
+      "priceMaxINR": 30,
+      "shelfLife": "7-10 days (refrigerated)",
+      "storageTip": "Place trimmed stems in a jar with water covered loosely.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Mint Leaves"
+      ]
+    },
+    {
+      "name": "Mint Leaves",
+      "aliases": [
+        "mint",
+        "pudina"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 15,
+      "priceMaxINR": 30,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Wrap damp stems in a paper towel inside a sealed container.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Fresh Coriander"
+      ]
+    },
+    {
+      "name": "Lemons",
+      "aliases": [
+        "lemon",
+        "nimbu",
+        "lime"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 25,
+      "priceMaxINR": 50,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Store in a sealed zip bag in the fridge to stay juicy.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Tamarind"
+      ]
+    },
+    {
+      "name": "Green Chilies",
+      "aliases": [
+        "green chili",
+        "hari mirch"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 15,
+      "priceMaxINR": 25,
+      "shelfLife": "1-2 weeks (refrigerated)",
+      "storageTip": "Remove stems and store in a paper-lined container in the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Red Chili Powder"
+      ]
+    },
+    {
+      "name": "Beetroot",
+      "aliases": [
+        "beetroot",
+        "chukandar"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Trim leafy tops 2 cm above root and refrigerate.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Carrots"
+      ]
+    },
+    {
+      "name": "Bottle Gourd (Lauki)",
+      "aliases": [
+        "lauki",
+        "bottle gourd",
+        "doodhi"
+      ],
+      "category": "Vegetables",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Store uncut in the vegetable drawer.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Bitter Gourd (Karela)",
+      "aliases": [
+        "karela",
+        "bitter gourd"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 30,
+      "priceMaxINR": 50,
+      "shelfLife": "4-6 days (refrigerated)",
+      "storageTip": "Keep dry in a perforated bag in the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Sweet Potato",
+      "aliases": [
+        "sweet potato",
+        "shakarkandi"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 30,
+      "priceMaxINR": 50,
+      "shelfLife": "2-3 weeks (cool dark pantry)",
+      "storageTip": "Keep in a dry, dark pantry; do not refrigerate raw.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Potatoes"
+      ]
+    },
+    {
+      "name": "Spring Onions",
+      "aliases": [
+        "spring onion",
+        "scallions"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 20,
+      "priceMaxINR": 40,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Wrap in a slightly damp paper towel in the crisper.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Onions"
+      ]
+    },
+    {
+      "name": "Button Mushrooms",
+      "aliases": [
+        "mushroom",
+        "mushrooms"
+      ],
+      "category": "Vegetables",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 45,
+      "priceMaxINR": 70,
+      "shelfLife": "3-4 days (refrigerated)",
+      "storageTip": "Store unwashed in a brown paper bag to avoid sliminess.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Bananas",
+      "aliases": [
+        "banana",
+        "kela"
+      ],
+      "category": "Fruits",
+      "unit": "dozen",
+      "baseQuantity": 1,
+      "priceMinINR": 45,
+      "priceMaxINR": 75,
+      "shelfLife": "4-6 days (room temperature)",
+      "storageTip": "Wrap stems in foil to slow ripening; freeze ripe slices.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Papaya"
+      ]
+    },
+    {
+      "name": "Apples",
+      "aliases": [
+        "apple",
+        "seb"
+      ],
+      "category": "Fruits",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 130,
+      "priceMaxINR": 200,
+      "shelfLife": "2-4 weeks (refrigerated)",
+      "storageTip": "Store in the crisper away from leafy greens.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Guava"
+      ]
+    },
+    {
+      "name": "Papaya",
+      "aliases": [
+        "papaya",
+        "papita"
+      ],
+      "category": "Fruits",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 45,
+      "priceMaxINR": 80,
+      "shelfLife": "3-5 days (refrigerated once ripe)",
+      "storageTip": "Ripen on counter, then refrigerate cut cubes airtight.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Mango"
+      ]
+    },
+    {
+      "name": "Oranges",
+      "aliases": [
+        "orange",
+        "santra",
+        "mosambi"
+      ],
+      "category": "Fruits",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 70,
+      "priceMaxINR": 120,
+      "shelfLife": "2 weeks (refrigerated)",
+      "storageTip": "Keep loose in the fridge crisper for juiciness.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Lemons"
+      ]
+    },
+    {
+      "name": "Pomegranate",
+      "aliases": [
+        "pomegranate",
+        "anar"
+      ],
+      "category": "Fruits",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 140,
+      "priceMaxINR": 220,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Whole fruits keep weeks in the fridge; arils last 4-5 days.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Guava",
+      "aliases": [
+        "guava",
+        "amrood"
+      ],
+      "category": "Fruits",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 35,
+      "priceMaxINR": 65,
+      "shelfLife": "4-5 days (refrigerated)",
+      "storageTip": "Move to fridge once slightly soft.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Apples"
+      ]
+    },
+    {
+      "name": "Mango",
+      "aliases": [
+        "mango",
+        "aam"
+      ],
+      "category": "Fruits",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 90,
+      "priceMaxINR": 180,
+      "shelfLife": "4-6 days (refrigerated once ripe)",
+      "storageTip": "Ripen at room temp, then chill or freeze pulp.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Papaya"
+      ]
+    },
+    {
+      "name": "Watermelon",
+      "aliases": [
+        "watermelon",
+        "tarbooz"
+      ],
+      "category": "Fruits",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 60,
+      "priceMaxINR": 110,
+      "shelfLife": "5-7 days (cut refrigerated)",
+      "storageTip": "Refrigerate cut pieces in an airtight container.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Grapes",
+      "aliases": [
+        "grapes",
+        "angoor"
+      ],
+      "category": "Fruits",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 50,
+      "priceMaxINR": 90,
+      "shelfLife": "7-10 days (refrigerated)",
+      "storageTip": "Store unwashed in a ventilated container in the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Pineapple",
+      "aliases": [
+        "pineapple",
+        "ananas"
+      ],
+      "category": "Fruits",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 60,
+      "priceMaxINR": 100,
+      "shelfLife": "3-5 days (cut refrigerated)",
+      "storageTip": "Keep whole on counter 1-2 days, refrigerate once cut.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Fresh Coconut",
+      "aliases": [
+        "coconut",
+        "nariyal"
+      ],
+      "category": "Fruits",
+      "unit": "pcs",
+      "baseQuantity": 1,
+      "priceMinINR": 30,
+      "priceMaxINR": 55,
+      "shelfLife": "4-5 days (fridge) / 2 months (frozen grated)",
+      "storageTip": "Freeze freshly grated coconut in portion bags.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Dates (Khajoor)",
+      "aliases": [
+        "dates",
+        "khajoor"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 90,
+      "priceMaxINR": 180,
+      "shelfLife": "6-9 months (airtight jar)",
+      "storageTip": "Keep in an airtight jar in a cool cupboard or fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Jaggery (Gud)"
+      ]
+    },
+    {
+      "name": "Basmati Rice",
+      "aliases": [
+        "basmati",
+        "rice",
+        "chawal"
+      ],
+      "category": "Grains & Flours",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 90,
+      "priceMaxINR": 150,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Store in an airtight container with 1-2 dried bay leaves.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sona Masoori Rice"
+      ]
+    },
+    {
+      "name": "Sona Masoori Rice",
+      "aliases": [
+        "sona masoori",
+        "white rice",
+        "rice"
+      ],
+      "category": "Grains & Flours",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 55,
+      "priceMaxINR": 85,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Keep dry in a sealed steel or glass bin.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Basmati Rice"
+      ]
+    },
+    {
+      "name": "Brown Rice",
+      "aliases": [
+        "brown rice"
+      ],
+      "category": "Grains & Flours",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 90,
+      "priceMaxINR": 140,
+      "shelfLife": "6 months (airtight cool pantry)",
+      "storageTip": "Store in a cool cupboard or fridge due to bran oils.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Basmati Rice"
+      ]
+    },
+    {
+      "name": "Whole Wheat Flour (Atta)",
+      "aliases": [
+        "atta",
+        "wheat flour",
+        "chapati flour"
+      ],
+      "category": "Grains & Flours",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 45,
+      "priceMaxINR": 70,
+      "shelfLife": "3-4 months (airtight pantry)",
+      "storageTip": "Keep in an airtight container; refrigerate in humid weather.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "substitutes": [
+        "Ragi Flour (Finger Millet)"
+      ]
+    },
+    {
+      "name": "Refined Flour (Maida)",
+      "aliases": [
+        "maida",
+        "all purpose flour"
+      ],
+      "category": "Grains & Flours",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 40,
+      "priceMaxINR": 65,
+      "shelfLife": "6 months (airtight pantry)",
+      "storageTip": "Seal tightly away from kitchen moisture.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "substitutes": [
+        "Whole Wheat Flour (Atta)"
+      ]
+    },
+    {
+      "name": "Chickpea Flour (Besan)",
+      "aliases": [
+        "besan",
+        "gram flour"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 50,
+      "priceMaxINR": 80,
+      "shelfLife": "4-6 months (airtight pantry)",
+      "storageTip": "Store in a moisture-proof jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Semolina (Suji / Rava)",
+      "aliases": [
+        "suji",
+        "rava",
+        "semolina"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 35,
+      "priceMaxINR": 55,
+      "shelfLife": "4-6 months (airtight pantry)",
+      "storageTip": "Lightly dry-roast before storing to prevent pantry insects.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "substitutes": [
+        "Broken Wheat (Daliya)"
+      ]
+    },
+    {
+      "name": "Flattened Rice (Poha)",
+      "aliases": [
+        "poha",
+        "flattened rice",
+        "aval"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 35,
+      "priceMaxINR": 60,
+      "shelfLife": "6 months (airtight pantry)",
+      "storageTip": "Keep sealed so flakes stay crisp.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Rolled Oats"
+      ]
+    },
+    {
+      "name": "Rolled Oats",
+      "aliases": [
+        "oats",
+        "oatmeal"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 90,
+      "priceMaxINR": 145,
+      "shelfLife": "6-12 months (airtight pantry)",
+      "storageTip": "Store away from humidity in a sealed jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Broken Wheat (Daliya)"
+      ]
+    },
+    {
+      "name": "Quinoa",
+      "aliases": [
+        "quinoa"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 120,
+      "priceMaxINR": 200,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Keep dry in a cool dark cupboard.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Brown Rice"
+      ]
+    },
+    {
+      "name": "Ragi Flour (Finger Millet)",
+      "aliases": [
+        "ragi",
+        "nachni",
+        "finger millet"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 45,
+      "priceMaxINR": 75,
+      "shelfLife": "3-4 months (airtight pantry)",
+      "storageTip": "Store in a cool, dry sealed jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Jowar Flour (Sorghum)"
+      ]
+    },
+    {
+      "name": "Jowar Flour (Sorghum)",
+      "aliases": [
+        "jowar",
+        "sorghum flour"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 45,
+      "priceMaxINR": 75,
+      "shelfLife": "3-4 months (airtight pantry)",
+      "storageTip": "Refrigerate opened millet flours in warm climates.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Ragi Flour (Finger Millet)"
+      ]
+    },
+    {
+      "name": "Broken Wheat (Daliya)",
+      "aliases": [
+        "daliya",
+        "broken wheat",
+        "bulgur"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 40,
+      "priceMaxINR": 65,
+      "shelfLife": "6 months (airtight pantry)",
+      "storageTip": "Store in an airtight container away from sunlight.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "substitutes": [
+        "Rolled Oats"
+      ]
+    },
+    {
+      "name": "Whole Wheat Bread",
+      "aliases": [
+        "bread",
+        "brown bread"
+      ],
+      "category": "Grains & Flours",
+      "unit": "g",
+      "baseQuantity": 400,
+      "priceMinINR": 45,
+      "priceMaxINR": 65,
+      "shelfLife": "4-5 days (room temp) / 2 months (freezer)",
+      "storageTip": "Freeze half the loaf and toast directly from frozen.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Toor Dal (Pigeon Peas)",
+      "aliases": [
+        "toor dal",
+        "arhar dal"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 145,
+      "priceMaxINR": 195,
+      "shelfLife": "9-12 months (airtight pantry)",
+      "storageTip": "Keep completely dry in a tightly sealed jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Moong Dal"
+      ]
+    },
+    {
+      "name": "Moong Dal",
+      "aliases": [
+        "moong dal",
+        "split yellow mung"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 125,
+      "priceMaxINR": 165,
+      "shelfLife": "9-12 months (airtight pantry)",
+      "storageTip": "Store in a cool, dark cabinet.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Masoor Dal"
+      ]
+    },
+    {
+      "name": "Whole Green Moong",
+      "aliases": [
+        "green moong",
+        "mung beans"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 120,
+      "priceMaxINR": 160,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Keep dry; sprout small batches in a damp cloth.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Kala Chana"
+      ]
+    },
+    {
+      "name": "Masoor Dal",
+      "aliases": [
+        "masoor dal",
+        "red lentils"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 110,
+      "priceMaxINR": 145,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Store in an airtight glass or steel jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Moong Dal"
+      ]
+    },
+    {
+      "name": "Chana Dal",
+      "aliases": [
+        "chana dal",
+        "split bengal gram"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 95,
+      "priceMaxINR": 130,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Keep moisture-free in a sealed container.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Toor Dal (Pigeon Peas)"
+      ]
+    },
+    {
+      "name": "Urad Dal",
+      "aliases": [
+        "urad dal",
+        "black gram"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 130,
+      "priceMaxINR": 175,
+      "shelfLife": "12 months (airtight pantry)",
+      "storageTip": "Store in a dry jar away from stove steam.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Kabuli Chana (Chickpeas)",
+      "aliases": [
+        "chickpeas",
+        "kabuli chana",
+        "chole"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 130,
+      "priceMaxINR": 180,
+      "shelfLife": "12 months (dry pantry)",
+      "storageTip": "Batch-boil and freeze in 2-cup portions for quick meals.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Kala Chana"
+      ]
+    },
+    {
+      "name": "Kala Chana",
+      "aliases": [
+        "kala chana",
+        "black chickpeas"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 95,
+      "priceMaxINR": 130,
+      "shelfLife": "12 months (dry pantry)",
+      "storageTip": "Keep sealed away from humidity.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Kabuli Chana (Chickpeas)"
+      ]
+    },
+    {
+      "name": "Rajma (Kidney Beans)",
+      "aliases": [
+        "rajma",
+        "kidney beans"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 140,
+      "priceMaxINR": 190,
+      "shelfLife": "12 months (dry pantry)",
+      "storageTip": "Store away from sunlight so beans do not harden.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Lobia (Black-Eyed Peas)"
+      ]
+    },
+    {
+      "name": "Lobia (Black-Eyed Peas)",
+      "aliases": [
+        "lobia",
+        "black eyed peas",
+        "chawli"
+      ],
+      "category": "Pulses & Legumes",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 110,
+      "priceMaxINR": 150,
+      "shelfLife": "12 months (dry pantry)",
+      "storageTip": "Store in an airtight jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Rajma (Kidney Beans)"
+      ]
+    },
+    {
+      "name": "Milk",
+      "aliases": [
+        "milk",
+        "doodh",
+        "toned milk",
+        "full cream milk"
+      ],
+      "category": "Dairy",
+      "unit": "L",
+      "baseQuantity": 1,
+      "priceMinINR": 56,
+      "priceMaxINR": 72,
+      "shelfLife": "2-3 days after opening (refrigerated)",
+      "storageTip": "Store on a cold middle fridge shelf, not the door.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Unsweetened Soy Milk"
+      ]
+    },
+    {
+      "name": "Plain Curd (Dahi)",
+      "aliases": [
+        "curd",
+        "yogurt",
+        "dahi"
+      ],
+      "category": "Dairy",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 40,
+      "priceMaxINR": 60,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Always scoop with a clean, dry spoon.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Unsweetened Soy Milk"
+      ]
+    },
+    {
+      "name": "Paneer (Cottage Cheese)",
+      "aliases": [
+        "paneer",
+        "cottage cheese"
+      ],
+      "category": "Dairy",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 85,
+      "priceMaxINR": 115,
+      "shelfLife": "4-5 days (refrigerated)",
+      "storageTip": "Submerge unused paneer in fresh cold water in a sealed box.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Butter",
+      "aliases": [
+        "butter",
+        "makhan"
+      ],
+      "category": "Dairy",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 54,
+      "priceMaxINR": 65,
+      "shelfLife": "1-2 months (refrigerated)",
+      "storageTip": "Keep tightly wrapped in foil or a covered butter dish.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Olive Oil"
+      ]
+    },
+    {
+      "name": "Desi Ghee",
+      "aliases": [
+        "ghee",
+        "clarified butter"
+      ],
+      "category": "Dairy",
+      "unit": "ml",
+      "baseQuantity": 500,
+      "priceMinINR": 290,
+      "priceMaxINR": 380,
+      "shelfLife": "6-9 months (cool pantry)",
+      "storageTip": "Use a clean dry spoon and seal tightly.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Mustard Oil"
+      ]
+    },
+    {
+      "name": "Cheddar / Mozzarella Cheese",
+      "aliases": [
+        "cheese",
+        "cheddar",
+        "mozzarella"
+      ],
+      "category": "Dairy",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 120,
+      "priceMaxINR": 170,
+      "shelfLife": "2-3 weeks (refrigerated)",
+      "storageTip": "Wrap in parchment paper inside a zip bag.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Fresh Cream",
+      "aliases": [
+        "cream",
+        "malai"
+      ],
+      "category": "Dairy",
+      "unit": "ml",
+      "baseQuantity": 200,
+      "priceMinINR": 65,
+      "priceMaxINR": 90,
+      "shelfLife": "4-5 days after opening (refrigerated)",
+      "storageTip": "Keep chilled at the back of the fridge.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": [
+        "Cashews"
+      ]
+    },
+    {
+      "name": "Buttermilk (Chaas)",
+      "aliases": [
+        "buttermilk",
+        "chaas"
+      ],
+      "category": "Dairy",
+      "unit": "ml",
+      "baseQuantity": 500,
+      "priceMinINR": 25,
+      "priceMaxINR": 40,
+      "shelfLife": "3-4 days (refrigerated)",
+      "storageTip": "Keep refrigerated and shake before pouring.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Chicken Eggs",
+      "aliases": [
+        "egg",
+        "eggs",
+        "anda"
+      ],
+      "category": "Eggs",
+      "unit": "dozen",
+      "baseQuantity": 1,
+      "priceMinINR": 75,
+      "priceMaxINR": 105,
+      "shelfLife": "3-5 weeks (refrigerated)",
+      "storageTip": "Keep eggs in their carton on a middle fridge shelf.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [
+        "egg"
+      ],
+      "substitutes": [
+        "Firm Tofu",
+        "Chickpea Flour (Besan)"
+      ]
+    },
+    {
+      "name": "Chicken Breast (Boneless)",
+      "aliases": [
+        "chicken breast",
+        "boneless chicken"
+      ],
+      "category": "Chicken & Mutton",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 160,
+      "priceMaxINR": 220,
+      "shelfLife": "1-2 days (refrigerated) / 3 months (frozen)",
+      "storageTip": "Freeze in single-meal packs if not cooking within 24 hours.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Firm Tofu",
+        "Soya Chunks"
+      ]
+    },
+    {
+      "name": "Chicken Curry Cut",
+      "aliases": [
+        "chicken",
+        "curry cut chicken"
+      ],
+      "category": "Chicken & Mutton",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 130,
+      "priceMaxINR": 180,
+      "shelfLife": "1-2 days (refrigerated) / 3 months (frozen)",
+      "storageTip": "Keep on the lowest fridge shelf in a leak-proof container.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Soya Chunks"
+      ]
+    },
+    {
+      "name": "Chicken Mince (Keema)",
+      "aliases": [
+        "chicken keema",
+        "minced chicken"
+      ],
+      "category": "Chicken & Mutton",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 170,
+      "priceMaxINR": 230,
+      "shelfLife": "1-2 days (refrigerated) / 2 months (frozen)",
+      "storageTip": "Cook or freeze on the day of purchase.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Soya Chunks"
+      ]
+    },
+    {
+      "name": "Mutton Curry Cut",
+      "aliases": [
+        "mutton",
+        "goat meat"
+      ],
+      "category": "Chicken & Mutton",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 360,
+      "priceMaxINR": 460,
+      "shelfLife": "1-2 days (refrigerated) / 3 months (frozen)",
+      "storageTip": "Keep chilled at 0-4°C or freeze promptly.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Mutton Mince (Keema)",
+      "aliases": [
+        "mutton keema",
+        "minced mutton"
+      ],
+      "category": "Chicken & Mutton",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 380,
+      "priceMaxINR": 480,
+      "shelfLife": "1-2 days (refrigerated) / 2 months (frozen)",
+      "storageTip": "Use within 24 hours or freeze flat in zip bags.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Rohu Fish",
+      "aliases": [
+        "rohu",
+        "freshwater fish"
+      ],
+      "category": "Fish & Seafood",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 140,
+      "priceMaxINR": 220,
+      "shelfLife": "1-2 days (refrigerated) / 2 months (frozen)",
+      "storageTip": "Store on ice in the coldest lower shelf; cook within 24-48 hours.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Pomfret",
+      "aliases": [
+        "pomfret",
+        "paplet"
+      ],
+      "category": "Fish & Seafood",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 320,
+      "priceMaxINR": 480,
+      "shelfLife": "1-2 days (refrigerated) / 2 months (frozen)",
+      "storageTip": "Clean, pat dry, and refrigerate airtight immediately.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Indian Mackerel (Bangda)",
+      "aliases": [
+        "bangda",
+        "mackerel"
+      ],
+      "category": "Fish & Seafood",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 140,
+      "priceMaxINR": 210,
+      "shelfLife": "1-2 days (refrigerated)",
+      "storageTip": "Cook within 24 hours for best freshness.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Salmon Fillets",
+      "aliases": [
+        "salmon"
+      ],
+      "category": "Fish & Seafood",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 650,
+      "priceMaxINR": 950,
+      "shelfLife": "1-2 days (refrigerated) / 2-3 months (frozen)",
+      "storageTip": "Keep vacuum-sealed or wrapped tightly on ice.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Prawns (Cleaned)",
+      "aliases": [
+        "prawns",
+        "shrimp",
+        "jhinga"
+      ],
+      "category": "Fish & Seafood",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 260,
+      "priceMaxINR": 400,
+      "shelfLife": "1-2 days (refrigerated) / 3 months (frozen)",
+      "storageTip": "Keep deveined prawns chilled at 0-2°C or freeze promptly.",
+      "dietTags": [
+        "non-vegetarian"
+      ],
+      "allergens": [
+        "shellfish"
+      ],
+      "substitutes": [
+        "Button Mushrooms"
+      ]
+    },
+    {
+      "name": "Turmeric Powder",
+      "aliases": [
+        "turmeric",
+        "haldi"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "12 months (airtight dark jar)",
+      "storageTip": "Keep away from stove steam and direct light.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Cumin Seeds",
+      "aliases": [
+        "cumin",
+        "jeera"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 45,
+      "priceMaxINR": 75,
+      "shelfLife": "12-18 months (airtight pantry)",
+      "storageTip": "Whole seeds keep aroma twice as long as powder.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Coriander Powder",
+      "aliases": [
+        "coriander powder",
+        "dhania powder"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "9-12 months (airtight pantry)",
+      "storageTip": "Seal tightly to keep citrusy aroma.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Red Chili Powder",
+      "aliases": [
+        "chili powder",
+        "lal mirch"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 35,
+      "priceMaxINR": 60,
+      "shelfLife": "9-12 months (airtight pantry)",
+      "storageTip": "Refrigerate in humid weather to prevent clumping.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Black Peppercorns"
+      ]
+    },
+    {
+      "name": "Garam Masala",
+      "aliases": [
+        "garam masala"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 55,
+      "priceMaxINR": 95,
+      "shelfLife": "6-9 months (airtight jar)",
+      "storageTip": "Store in small batches in an opaque jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Mustard Seeds",
+      "aliases": [
+        "mustard seeds",
+        "rai",
+        "sarson"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 20,
+      "priceMaxINR": 35,
+      "shelfLife": "12-18 months (airtight pantry)",
+      "storageTip": "Keep dry in a tightly capped spice tin.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Cumin Seeds"
+      ]
+    },
+    {
+      "name": "Black Peppercorns",
+      "aliases": [
+        "black pepper",
+        "kali mirch"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 75,
+      "priceMaxINR": 120,
+      "shelfLife": "18-24 months (airtight jar)",
+      "storageTip": "Grind fresh as needed for peak flavor.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Red Chili Powder"
+      ]
+    },
+    {
+      "name": "Green Cardamom",
+      "aliases": [
+        "cardamom",
+        "elaichi"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 110,
+      "priceMaxINR": 175,
+      "shelfLife": "12 months (airtight jar)",
+      "storageTip": "Keep pods whole until ready to crush.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Cinnamon Sticks",
+      "aliases": [
+        "cinnamon",
+        "dalchini"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 40,
+      "priceMaxINR": 70,
+      "shelfLife": "18-24 months (airtight pantry)",
+      "storageTip": "Store whole bark in a dry spice jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Cloves",
+      "aliases": [
+        "cloves",
+        "laung"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 60,
+      "priceMaxINR": 95,
+      "shelfLife": "18-24 months (airtight pantry)",
+      "storageTip": "Store whole buds away from heat.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Bay Leaves",
+      "aliases": [
+        "bay leaf",
+        "tej patta"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 25,
+      "priceMaxINR": 45,
+      "shelfLife": "12-18 months (airtight jar)",
+      "storageTip": "Keep dried leaves whole in an airtight tin.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Asafoetida (Hing)",
+      "aliases": [
+        "hing",
+        "asafoetida"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 65,
+      "priceMaxINR": 110,
+      "shelfLife": "18-24 months (sealed jar)",
+      "storageTip": "Store in a tightly sealed jar so its aroma does not transfer.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Fenugreek Seeds",
+      "aliases": [
+        "methi seeds",
+        "fenugreek"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 20,
+      "priceMaxINR": 35,
+      "shelfLife": "12-18 months (airtight pantry)",
+      "storageTip": "Keep dry in a spice jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Kasuri Methi",
+      "aliases": [
+        "kasuri methi",
+        "dried fenugreek leaves"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 50,
+      "priceMinINR": 30,
+      "priceMaxINR": 55,
+      "shelfLife": "9-12 months (airtight jar)",
+      "storageTip": "Store away from moisture so leaves stay crisp.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Fresh Coriander"
+      ]
+    },
+    {
+      "name": "Tamarind",
+      "aliases": [
+        "tamarind",
+        "imli"
+      ],
+      "category": "Spices & Seasonings",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 45,
+      "priceMaxINR": 80,
+      "shelfLife": "6-9 months (airtight jar or fridge)",
+      "storageTip": "Refrigerate seedless blocks to keep soft and dark.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Lemons"
+      ]
+    },
+    {
+      "name": "Sunflower Oil",
+      "aliases": [
+        "sunflower oil",
+        "cooking oil"
+      ],
+      "category": "Oils & Fats",
+      "unit": "L",
+      "baseQuantity": 1,
+      "priceMinINR": 130,
+      "priceMaxINR": 175,
+      "shelfLife": "9-12 months (cool dark cabinet)",
+      "storageTip": "Store away from stove heat and sunlight.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Groundnut Oil"
+      ]
+    },
+    {
+      "name": "Mustard Oil",
+      "aliases": [
+        "mustard oil",
+        "sarson tel"
+      ],
+      "category": "Oils & Fats",
+      "unit": "L",
+      "baseQuantity": 1,
+      "priceMinINR": 145,
+      "priceMaxINR": 195,
+      "shelfLife": "9-12 months (cool dark cabinet)",
+      "storageTip": "Keep tightly capped in an opaque bottle.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sunflower Oil"
+      ]
+    },
+    {
+      "name": "Groundnut Oil",
+      "aliases": [
+        "groundnut oil",
+        "peanut oil"
+      ],
+      "category": "Oils & Fats",
+      "unit": "L",
+      "baseQuantity": 1,
+      "priceMinINR": 165,
+      "priceMaxINR": 220,
+      "shelfLife": "9-12 months (cool dark cabinet)",
+      "storageTip": "Keep cool and tightly sealed.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "peanuts"
+      ],
+      "substitutes": [
+        "Sunflower Oil"
+      ]
+    },
+    {
+      "name": "Olive Oil",
+      "aliases": [
+        "olive oil",
+        "extra virgin olive oil"
+      ],
+      "category": "Oils & Fats",
+      "unit": "ml",
+      "baseQuantity": 500,
+      "priceMinINR": 380,
+      "priceMaxINR": 620,
+      "shelfLife": "12-18 months (dark glass bottle)",
+      "storageTip": "Store in a dark cupboard, never beside the stove.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sunflower Oil"
+      ]
+    },
+    {
+      "name": "Coconut Oil",
+      "aliases": [
+        "coconut oil"
+      ],
+      "category": "Oils & Fats",
+      "unit": "ml",
+      "baseQuantity": 500,
+      "priceMinINR": 140,
+      "priceMaxINR": 220,
+      "shelfLife": "12-18 months (cool pantry)",
+      "storageTip": "Solidifies naturally below 24°C; keep tightly sealed.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sunflower Oil"
+      ]
+    },
+    {
+      "name": "Sesame Oil",
+      "aliases": [
+        "sesame oil",
+        "til oil"
+      ],
+      "category": "Oils & Fats",
+      "unit": "ml",
+      "baseQuantity": 500,
+      "priceMinINR": 180,
+      "priceMaxINR": 260,
+      "shelfLife": "9-12 months (cool dark pantry)",
+      "storageTip": "Keep in a dark cabinet or refrigerate toasted sesame oil.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "sesame"
+      ],
+      "substitutes": [
+        "Sunflower Oil"
+      ]
+    },
+    {
+      "name": "Almonds (Badam)",
+      "aliases": [
+        "almonds",
+        "badam"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 190,
+      "priceMaxINR": 260,
+      "shelfLife": "6-9 months (refrigerated airtight)",
+      "storageTip": "Store in an airtight glass jar in the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "substitutes": [
+        "Raw Peanuts"
+      ]
+    },
+    {
+      "name": "Cashews (Kaju)",
+      "aliases": [
+        "cashews",
+        "kaju"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 210,
+      "priceMaxINR": 290,
+      "shelfLife": "6 months (refrigerated airtight)",
+      "storageTip": "Refrigerate to keep natural oils fresh.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "substitutes": [
+        "Almonds (Badam)"
+      ]
+    },
+    {
+      "name": "Walnuts (Akhrot)",
+      "aliases": [
+        "walnuts",
+        "akhrot"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 240,
+      "priceMaxINR": 340,
+      "shelfLife": "6 months (refrigerated) / 12 months (frozen)",
+      "storageTip": "Keep chilled or frozen to prevent bitterness.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "substitutes": [
+        "Almonds (Badam)"
+      ]
+    },
+    {
+      "name": "Pistachios (Pista)",
+      "aliases": [
+        "pistachios",
+        "pista"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 260,
+      "priceMaxINR": 360,
+      "shelfLife": "6 months (refrigerated airtight)",
+      "storageTip": "Store shelled kernels in a sealed jar in the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "substitutes": [
+        "Almonds (Badam)"
+      ]
+    },
+    {
+      "name": "Raisins (Kishmish)",
+      "aliases": [
+        "raisins",
+        "kishmish"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 80,
+      "priceMaxINR": 130,
+      "shelfLife": "6-12 months (airtight jar)",
+      "storageTip": "Keep sealed so raisins stay plump.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Dates (Khajoor)"
+      ]
+    },
+    {
+      "name": "Raw Peanuts",
+      "aliases": [
+        "peanuts",
+        "moongfali",
+        "groundnuts"
+      ],
+      "category": "Dry Fruits & Nuts",
+      "unit": "g",
+      "baseQuantity": 500,
+      "priceMinINR": 75,
+      "priceMaxINR": 110,
+      "shelfLife": "3-6 months (airtight pantry or fridge)",
+      "storageTip": "Refrigerate during warm months.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "peanuts"
+      ],
+      "substitutes": [
+        "Roasted Chana Dal"
+      ]
+    },
+    {
+      "name": "Iodized Salt",
+      "aliases": [
+        "salt",
+        "namak"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 22,
+      "priceMaxINR": 32,
+      "shelfLife": "Indefinite (dry jar)",
+      "storageTip": "Keep in a dry ceramic or glass jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Sugar",
+      "aliases": [
+        "sugar",
+        "cheeni"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 44,
+      "priceMaxINR": 56,
+      "shelfLife": "18-24 months (airtight jar)",
+      "storageTip": "Keep sealed away from ants and moisture.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Jaggery (Gud)"
+      ]
+    },
+    {
+      "name": "Jaggery (Gud)",
+      "aliases": [
+        "jaggery",
+        "gud"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "kg",
+      "baseQuantity": 1,
+      "priceMinINR": 60,
+      "priceMaxINR": 95,
+      "shelfLife": "6-12 months (airtight jar)",
+      "storageTip": "Refrigerate in humid monsoon months.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Sugar"
+      ]
+    },
+    {
+      "name": "Honey",
+      "aliases": [
+        "honey",
+        "shahad"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 110,
+      "priceMaxINR": 185,
+      "shelfLife": "24 months+ (sealed jar at room temp)",
+      "storageTip": "Keep tightly capped at room temperature; never refrigerate.",
+      "dietTags": [
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Jaggery (Gud)"
+      ]
+    },
+    {
+      "name": "Tea Leaves",
+      "aliases": [
+        "tea",
+        "chai patti"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 250,
+      "priceMinINR": 110,
+      "priceMaxINR": 165,
+      "shelfLife": "12 months (airtight opaque tin)",
+      "storageTip": "Store away from strong-smelling spices.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Coffee Powder",
+      "aliases": [
+        "coffee",
+        "instant coffee"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 120,
+      "priceMaxINR": 210,
+      "shelfLife": "6-9 months (airtight jar)",
+      "storageTip": "Keep sealed in a cool cupboard, not the fridge.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": []
+    },
+    {
+      "name": "Firm Tofu",
+      "aliases": [
+        "tofu",
+        "bean curd"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 70,
+      "priceMaxINR": 100,
+      "shelfLife": "5-7 days (refrigerated)",
+      "storageTip": "Submerge leftover tofu in fresh water in a sealed container.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "substitutes": [
+        "Paneer (Cottage Cheese)"
+      ]
+    },
+    {
+      "name": "Unsweetened Soy Milk",
+      "aliases": [
+        "soy milk",
+        "plant milk"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "L",
+      "baseQuantity": 1,
+      "priceMinINR": 160,
+      "priceMaxINR": 230,
+      "shelfLife": "7 days after opening (refrigerated)",
+      "storageTip": "Refrigerate immediately after opening.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "substitutes": [
+        "Milk"
+      ]
+    },
+    {
+      "name": "Soya Chunks",
+      "aliases": [
+        "soya chunks",
+        "nutrela",
+        "tvp"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 45,
+      "priceMaxINR": 65,
+      "shelfLife": "9 months (airtight pantry)",
+      "storageTip": "Keep dry in a zip-lock or sealed jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "substitutes": [
+        "Firm Tofu"
+      ]
+    },
+    {
+      "name": "Tomato Puree",
+      "aliases": [
+        "tomato puree",
+        "tomato paste"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 30,
+      "priceMaxINR": 50,
+      "shelfLife": "5 days after opening (fridge) / 3 months (frozen)",
+      "storageTip": "Freeze leftover puree in ice cube trays.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Tomatoes"
+      ]
+    },
+    {
+      "name": "Soy Sauce",
+      "aliases": [
+        "soy sauce"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "ml",
+      "baseQuantity": 200,
+      "priceMinINR": 55,
+      "priceMaxINR": 85,
+      "shelfLife": "12 months (refrigerate after opening)",
+      "storageTip": "Refrigerate after opening to preserve flavor.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Sesame Seeds (Til)",
+      "aliases": [
+        "sesame seeds",
+        "til"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 100,
+      "priceMinINR": 35,
+      "priceMaxINR": 60,
+      "shelfLife": "6-9 months (airtight jar)",
+      "storageTip": "Refrigerate for longer freshness.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [
+        "sesame"
+      ],
+      "substitutes": []
+    },
+    {
+      "name": "Flaxseeds",
+      "aliases": [
+        "flaxseed",
+        "alsi"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 55,
+      "priceMaxINR": 90,
+      "shelfLife": "12 months (whole) / 3 months (ground refrigerated)",
+      "storageTip": "1 tbsp ground flax + 3 tbsp water works as a vegan egg binder.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Chia Seeds"
+      ]
+    },
+    {
+      "name": "Chia Seeds",
+      "aliases": [
+        "chia seeds"
+      ],
+      "category": "Pantry & Staples",
+      "unit": "g",
+      "baseQuantity": 200,
+      "priceMinINR": 95,
+      "priceMaxINR": 160,
+      "shelfLife": "12-18 months (airtight cool pantry)",
+      "storageTip": "Keep dry in a sealed glass jar.",
+      "dietTags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "allergens": [],
+      "substitutes": [
+        "Flaxseeds"
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "name": "Dal Tadka",
+      "mealType": "lunch",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Toor Dal (Pigeon Peas)",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Cumin Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Coriander",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 61,
+      "estimatedCostMaxINR": 93,
+      "allergens": []
+    },
+    {
+      "name": "Chana Masala",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Kabuli Chana (Chickpeas)",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Ginger",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Coriander Powder",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 72,
+      "estimatedCostMaxINR": 114,
+      "allergens": []
+    },
+    {
+      "name": "Rajma Chawal",
+      "mealType": "lunch",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Rajma (Kidney Beans)",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Basmati Rice",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Ginger",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Cumin Seeds",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 100,
+      "estimatedCostMaxINR": 156,
+      "allergens": []
+    },
+    {
+      "name": "Kanda Poha",
+      "mealType": "breakfast",
+      "dietTag": "vegan",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Flattened Rice (Poha)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Raw Peanuts",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Lemons",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 33,
+      "estimatedCostMaxINR": 56,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "name": "Vegetable Upma",
+      "mealType": "breakfast",
+      "dietTag": "vegan",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Semolina (Suji / Rava)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Carrots",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 31,
+      "estimatedCostMaxINR": 53,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Idli Sambar",
+      "mealType": "breakfast",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Sona Masoori Rice",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Urad Dal",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Toor Dal (Pigeon Peas)",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tamarind",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 64,
+      "estimatedCostMaxINR": 95,
+      "allergens": []
+    },
+    {
+      "name": "Vegetable Pulao",
+      "mealType": "lunch",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Basmati Rice",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Carrots",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "French Beans",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 76,
+      "estimatedCostMaxINR": 133,
+      "allergens": []
+    },
+    {
+      "name": "Aloo Gobi",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Cauliflower (Gobi)",
+          "quantity": 1,
+          "unit": "pcs"
+        },
+        {
+          "name": "Potatoes",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Oil",
+          "quantity": 30,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 58,
+      "estimatedCostMaxINR": 106,
+      "allergens": []
+    },
+    {
+      "name": "Bhindi Masala",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Okra (Bhindi)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Coriander Powder",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 47,
+      "estimatedCostMaxINR": 85,
+      "allergens": []
+    },
+    {
+      "name": "Palak Tofu",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Spinach (Palak)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Firm Tofu",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 25,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 103,
+      "estimatedCostMaxINR": 163,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "name": "Besan Chilla",
+      "mealType": "breakfast",
+      "dietTag": "vegan",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Chickpea Flour (Besan)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Coriander",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 30,
+      "estimatedCostMaxINR": 51,
+      "allergens": []
+    },
+    {
+      "name": "Masoor Dal Khichdi",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Sona Masoori Rice",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Masoor Dal",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Carrots",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Cumin Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 20,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 41,
+      "estimatedCostMaxINR": 62,
+      "allergens": []
+    },
+    {
+      "name": "Baingan Bharta",
+      "mealType": "dinner",
+      "dietTag": "vegan",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Eggplant (Brinjal)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Oil",
+          "quantity": 25,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 47,
+      "estimatedCostMaxINR": 86,
+      "allergens": []
+    },
+    {
+      "name": "Sprouted Moong Salad",
+      "mealType": "snack",
+      "dietTag": "vegan",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Whole Green Moong",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Cucumber",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Lemons",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Coriander",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 35,
+      "estimatedCostMaxINR": 58,
+      "allergens": []
+    },
+    {
+      "name": "Soya Chunks Curry",
+      "mealType": "lunch",
+      "dietTag": "vegan",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Soya Chunks",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Potatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 73,
+      "estimatedCostMaxINR": 115,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "name": "Paneer Butter Masala",
+      "mealType": "dinner",
+      "dietTag": "vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Paneer (Cottage Cheese)",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Butter",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Cream",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Cashews (Kaju)",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Kasuri Methi",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 283,
+      "estimatedCostMaxINR": 392,
+      "allergens": [
+        "dairy",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Palak Paneer",
+      "mealType": "lunch",
+      "dietTag": "vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Spinach (Palak)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Paneer (Cottage Cheese)",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 177,
+      "estimatedCostMaxINR": 258,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Veg Biryani",
+      "mealType": "lunch",
+      "dietTag": "vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Basmati Rice",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Carrots",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Potatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 123,
+      "estimatedCostMaxINR": 201,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Curd Rice",
+      "mealType": "lunch",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Sona Masoori Rice",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Milk",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Mustard Seeds",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Pomegranate",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 15,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 55,
+      "estimatedCostMaxINR": 82,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Aloo Paratha with Curd",
+      "mealType": "breakfast",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Whole Wheat Flour (Atta)",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Potatoes",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Fresh Coriander",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 55,
+      "estimatedCostMaxINR": 84,
+      "allergens": [
+        "dairy",
+        "gluten"
+      ]
+    },
+    {
+      "name": "Paneer Bhurji",
+      "mealType": "dinner",
+      "dietTag": "vegetarian",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Paneer (Cottage Cheese)",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Bell Peppers (Capsicum)",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Butter",
+          "quantity": 25,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 136,
+      "estimatedCostMaxINR": 190,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Ghee Dal Khichdi with Raita",
+      "mealType": "dinner",
+      "dietTag": "vegetarian",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Sona Masoori Rice",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Moong Dal",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Cucumber",
+          "quantity": 100,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 71,
+      "estimatedCostMaxINR": 103,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Oats Milk Porridge with Honey",
+      "mealType": "breakfast",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Rolled Oats",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "name": "Milk",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "Bananas",
+          "quantity": 2,
+          "unit": "pcs"
+        },
+        {
+          "name": "Honey",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Almonds (Badam)",
+          "quantity": 25,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 84,
+      "estimatedCostMaxINR": 124,
+      "allergens": [
+        "dairy",
+        "nuts"
+      ]
+    },
+    {
+      "name": "Egg Curry",
+      "mealType": "dinner",
+      "dietTag": "vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Chicken Eggs",
+          "quantity": 6,
+          "unit": "pcs"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Potatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 65,
+      "estimatedCostMaxINR": 102,
+      "allergens": [
+        "egg"
+      ]
+    },
+    {
+      "name": "Egg Bhurji",
+      "mealType": "breakfast",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Chicken Eggs",
+          "quantity": 4,
+          "unit": "pcs"
+        },
+        {
+          "name": "Onions",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Butter",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Whole Wheat Bread",
+          "quantity": 150,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 59,
+      "estimatedCostMaxINR": 84,
+      "allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ]
+    },
+    {
+      "name": "Masala Omelette & Toast",
+      "mealType": "breakfast",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Chicken Eggs",
+          "quantity": 4,
+          "unit": "pcs"
+        },
+        {
+          "name": "Whole Wheat Bread",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Butter",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Coriander",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 55,
+      "estimatedCostMaxINR": 79,
+      "allergens": [
+        "dairy",
+        "egg",
+        "gluten"
+      ]
+    },
+    {
+      "name": "Mango Lassi",
+      "mealType": "snack",
+      "dietTag": "vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Mango",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Sugar",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Green Cardamom",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 63,
+      "estimatedCostMaxINR": 111,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Chicken Curry",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Chicken Curry Cut",
+          "quantity": 750,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Ginger",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 231,
+      "estimatedCostMaxINR": 335,
+      "allergens": []
+    },
+    {
+      "name": "Chicken Biryani",
+      "mealType": "lunch",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Chicken Curry Cut",
+          "quantity": 750,
+          "unit": "g"
+        },
+        {
+          "name": "Basmati Rice",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Mint Leaves",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 299,
+      "estimatedCostMaxINR": 436,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Grilled Chicken with Veggies",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Chicken Breast (Boneless)",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Broccoli",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Bell Peppers (Capsicum)",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Olive Oil",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "name": "Black Peppercorns",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 188,
+      "estimatedCostMaxINR": 278,
+      "allergens": []
+    },
+    {
+      "name": "Butter Chicken",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Chicken Breast (Boneless)",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 400,
+          "unit": "g"
+        },
+        {
+          "name": "Butter",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Cream",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Kasuri Methi",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 280,
+      "estimatedCostMaxINR": 390,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Chicken Keema Masala",
+      "mealType": "lunch",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Chicken Mince (Keema)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 35,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 204,
+      "estimatedCostMaxINR": 293,
+      "allergens": []
+    },
+    {
+      "name": "Pepper Chicken Stir-Fry",
+      "mealType": "snack",
+      "dietTag": "non-vegetarian",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Chicken Breast (Boneless)",
+          "quantity": 450,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Bell Peppers (Capsicum)",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Black Peppercorns",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Soy Sauce",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 25,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 175,
+      "estimatedCostMaxINR": 251,
+      "allergens": [
+        "gluten",
+        "soy"
+      ]
+    },
+    {
+      "name": "Fish Curry",
+      "mealType": "lunch",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Rohu Fish",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Oil",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 8,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Seeds",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 190,
+      "estimatedCostMaxINR": 302,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "name": "Fish Fry",
+      "mealType": "snack",
+      "dietTag": "non-vegetarian",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Pomfret",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Semolina (Suji / Rava)",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "name": "Lemons",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Red Chili Powder",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Sunflower Oil",
+          "quantity": 40,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 339,
+      "estimatedCostMaxINR": 512,
+      "allergens": [
+        "fish",
+        "gluten"
+      ]
+    },
+    {
+      "name": "Grilled Salmon with Broccoli",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 2,
+      "ingredients": [
+        {
+          "name": "Salmon Fillets",
+          "quantity": 350,
+          "unit": "g"
+        },
+        {
+          "name": "Broccoli",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "name": "Olive Oil",
+          "quantity": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "Lemons",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Garlic",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 512,
+      "estimatedCostMaxINR": 761,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "name": "Mackerel (Bangda) Curry",
+      "mealType": "lunch",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Indian Mackerel (Bangda)",
+          "quantity": 600,
+          "unit": "g"
+        },
+        {
+          "name": "Fresh Coconut",
+          "quantity": 1,
+          "unit": "pcs"
+        },
+        {
+          "name": "Tamarind",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "name": "Red Chili Powder",
+          "quantity": 10,
+          "unit": "g"
+        },
+        {
+          "name": "Coconut Oil",
+          "quantity": 30,
+          "unit": "ml"
+        }
+      ],
+      "estimatedCostMinINR": 214,
+      "estimatedCostMaxINR": 334,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "name": "Prawn Masala",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 3,
+      "ingredients": [
+        {
+          "name": "Prawns (Cleaned)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Coconut Oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Turmeric Powder",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "name": "Ginger",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 284,
+      "estimatedCostMaxINR": 444,
+      "allergens": [
+        "shellfish"
+      ]
+    },
+    {
+      "name": "Mutton Curry",
+      "mealType": "dinner",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Mutton Curry Cut",
+          "quantity": 750,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 300,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Plain Curd (Dahi)",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Mustard Oil",
+          "quantity": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 578,
+      "estimatedCostMaxINR": 754,
+      "allergens": [
+        "dairy"
+      ]
+    },
+    {
+      "name": "Mutton Keema Matar",
+      "mealType": "lunch",
+      "dietTag": "non-vegetarian",
+      "serves": 4,
+      "ingredients": [
+        {
+          "name": "Mutton Mince (Keema)",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "name": "Green Peas",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "name": "Onions",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Desi Ghee",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "Garam Masala",
+          "quantity": 10,
+          "unit": "g"
+        }
+      ],
+      "estimatedCostMinINR": 427,
+      "estimatedCostMaxINR": 559,
+      "allergens": [
+        "dairy"
+      ]
+    }
+  ]
+}
